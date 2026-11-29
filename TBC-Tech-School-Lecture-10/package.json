@@ -1,0 +1,36 @@
+{
+  "name": "tbc-tech-school-lecture-10-databases-mongoose",
+  "version": "1.0.0",
+  "description": "TBC Tech School - Lecture 10: Databases, Mongoose and Express.js REST API",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "test-connection": "node 02-mongodb-atlas-connection/01-basic-connection.js",
+    "test-connection-events": "node 02-mongodb-atlas-connection/02-connection-with-events.js",
+    "server:connect": "node 02-mongodb-atlas-connection/03-express-with-mongo.js",
+    "run-schemas": "node 03-schemas-and-models/01-simple-schema.js",
+    "run-schema-types": "node 03-schemas-and-models/02-data-types-and-options.js",
+    "crud:server": "node 04-crud-operations/server.js",
+    "crud:test-client": "node 04-crud-operations/test-client.js",
+    "activity:seed": "node 05-constructivist-activity-database-mapping/seed.js",
+    "activity:server": "node 05-constructivist-activity-database-mapping/server.js",
+    "activity:test-client": "node 05-constructivist-activity-database-mapping/test-client.js",
+    "ai:server": "node 06-ai-schema-and-validation-strategy/server.js",
+    "ai:validate": "node 06-ai-schema-and-validation-strategy/01-custom-validators.js"
+  },
+  "keywords": [
+    "mongodb",
+    "mongoose",
+    "express",
+    "rest-api",
+    "tbc-tech-school",
+    "backend"
+  ],
+  "author": "TBC Tech School",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
